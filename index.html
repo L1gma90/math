@@ -266,7 +266,7 @@
                 </div>
 
                 <!-- Подфильтры тем выбранного раздела -->
-                <div id="topicPills" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
+                <div id="topicPills" class="flex flex-wrap items-center gap-1.5 py-0.5 max-w-full">
                     <!-- Генерируется через JS -->
                 </div>
             </div>
@@ -2958,7 +2958,7 @@
 
             const allBtn = document.createElement('button');
             allBtn.textContent = 'Все темы раздела';
-            allBtn.className = `px-3 py-1 rounded-full text-[11px] font-mono whitespace-nowrap border transition-all ${
+            allBtn.className = `px-3 py-1 rounded-full text-[11px] font-mono border transition-all ${
                 state.topicFilter === 'all'
                     ? 'bg-zinc-800 dark:bg-zinc-200 text-white dark:text-zinc-900 border-transparent'
                     : 'bg-white dark:bg-zinc-900 text-zinc-500 dark:text-zinc-400 border-zinc-200 dark:border-zinc-800 hover:border-zinc-400'
@@ -2974,7 +2974,7 @@
                 const active = state.topicFilter === t.id;
                 const btn = document.createElement('button');
                 btn.textContent = t.name;
-                btn.className = `px-3 py-1 rounded-full text-[11px] font-mono whitespace-nowrap border transition-all ${
+                btn.className = `px-3 py-1 rounded-full text-[11px] font-mono border transition-all ${
                     active
                         ? 'bg-zinc-800 dark:bg-zinc-200 text-white dark:text-zinc-900 border-transparent'
                         : 'bg-white dark:bg-zinc-900 text-zinc-500 dark:text-zinc-400 border-zinc-200 dark:border-zinc-800 hover:border-zinc-400'
